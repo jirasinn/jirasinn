@@ -22,7 +22,7 @@ I'm a Backend Engineer with **2+ years of full-time production experience** (plu
 | Domain | Technologies |
 | :--- | :--- |
 | **Languages & Frameworks** | Go (`gin`, `net/http`), TypeScript / JavaScript (`Node.js`, `NestJS`, `Next.js`), PHP (`Laravel`), Python, SQL |
-| **Databases & Search** | MongoDB / AWS DocumentDB (Aggregations, Indexing), Redis / Valkey Cluster, Meilisearch, MySQL / MariaDB |
+| **Databases & Search** | PostgreSQL (Prisma, `Decimal`), MongoDB / AWS DocumentDB (Aggregations, Indexing), Redis / Valkey Cluster, Meilisearch, MySQL / MariaDB |
 | **Infrastructure & Observability** | Docker, Docker Compose, AWS (`DocumentDB`, `ElastiCache`, `S3`), OpenTelemetry (`OTLP/gRPC`), Prometheus, Grafana, Elastic APM, Keycloak SSO, CI/CD |
 | **Engineering Practices** | Microservices, BFF, Clean Architecture, Table-Driven Unit & Integration Tests (`testify`), Cross-Service Contract Design, Swagger/OpenAPI |
 
@@ -30,9 +30,10 @@ I'm a Backend Engineer with **2+ years of full-time production experience** (plu
 
 ### Featured Open-Source Work
 
+- **[`gold-quant-terminal`](https://github.com/jirasinn/gold-quant-terminal)** — Personal FinTech Gold (`XAU/PAXG`) deterministic execution engine built with **NestJS 11, TypeScript, PostgreSQL/Prisma, Redis 7, Decimal.js & Socket.IO**. Features a Dual-Wallet double-entry ledger (`Safe Vault` + `Bot Wallet` with `+5%` profit skimming & `-15%` circuit breaker), atomic Redis close locks (`SET NX EX`) + daily state persistence, live Binance `miniTicker`+`bookTicker` Bid/Ask streaming, paired Shadow Random Baseline, 60-day real H1 replay simulator, Discord Embed webhooks, Docker production build, and GitHub Actions CI.
 - **[`line-webhook-bot-go`](https://github.com/jirasinn/line-webhook-bot-go)** — Clean-architecture Go LINE webhook service featuring constant-time raw-body HMAC-SHA256 verification, non-blocking goroutine processing, Redis idempotency deduplication, pluggable MongoDB/in-memory stores, Flex Message cards, and containerized `-race` integration tests on GitHub Actions CI.
 
-*(Most production work lives in private company repositories; additional personal FinTech/NestJS microservices demos are actively being prepared and published here.)*
+*(Most production PropTech work lives in private company repositories; the public repositories above demonstrate my backend architecture, concurrency safety, and testing practices.)*
 
 ---
 
