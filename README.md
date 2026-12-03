@@ -12,7 +12,7 @@ I'm a Backend Engineer with **2+ years of full-time production experience** (plu
 - **Architecture & Ownership:** Owned 2 core Go microservices + 2 BFF layers spanning 1,900+ platform routes (**1,060+ non-merge commits across 8 Go repos**, **300+ automated test files**).
 - **Platform Migration:** Maintained legacy PHP/Laravel v1 APIs (**740+ commits**) while migrating core domains to Go v2 microservices and MongoDB/DocumentDB without downtime.
 - **Performance & Reliability:** Replaced full-collection in-memory scans with MongoDB `$facet` aggregation pipelines, compound indexes, and Redis/Valkey cache-aside layers (tiered TTL + delete-on-write invalidation).
-- **Observability & Pragmatism:** Daily debugging and tracing with **OpenTelemetry (OTLP/gRPC)**, Prometheus, and Grafana — favoring clean, testable, low-ops-overhead designs.
+- **Observability & Pragmatism (Production @ NaYoo):** Daily production debugging and tracing with **OpenTelemetry (OTLP/gRPC)**, Prometheus, and Grafana — favoring clean, testable, low-ops-overhead designs.
 - **AI-Augmented Engineering:** Daily practitioner of AI-assisted engineering workflows (Claude Code, custom review/testing skills, deterministic verification hooks).
 
 ---
@@ -30,8 +30,8 @@ I'm a Backend Engineer with **2+ years of full-time production experience** (plu
 
 ### Featured Open-Source Work
 
-- **[`gold-quant-terminal`](https://github.com/jirasinn/gold-quant-terminal)** — Personal FinTech Gold (`XAU/PAXG`) deterministic execution engine built with **NestJS 11, TypeScript, PostgreSQL/Prisma, Redis 7, Decimal.js & Socket.IO**. Features a Dual-Wallet double-entry ledger (`Safe Vault` + `Bot Wallet` with `+5%` profit skimming & `-15%` circuit breaker), atomic Redis close locks (`SET NX EX`) + daily state persistence, live Binance `miniTicker`+`bookTicker` Bid/Ask streaming, paired Shadow Random Baseline, 60-day real H1 replay simulator, Discord Embed webhooks, Docker production build, and GitHub Actions CI.
-- **[`line-webhook-bot-go`](https://github.com/jirasinn/line-webhook-bot-go)** — Clean-architecture Go LINE webhook service featuring constant-time raw-body HMAC-SHA256 verification, non-blocking goroutine processing, Redis idempotency deduplication, pluggable MongoDB/in-memory stores, Flex Message cards, and containerized `-race` integration tests on GitHub Actions CI.
+- **[`gold-quant-terminal`](https://github.com/jirasinn/gold-quant-terminal)** — Personal FinTech Gold (`XAU/PAXG`) deterministic paper-trading engine built with **NestJS 11, TypeScript, PostgreSQL 16 (Prisma SQL Migrations), Redis 7, Decimal.js & Socket.IO**. Features a True Double-Entry Dual-Wallet ledger (`Σ = 0` invariant enforced across `VAULT`/`BOT_FREE`/`BOT_MARGIN`/`MARKET_PNL`/`FEES`/`EXTERNAL` with `SELECT ... FOR UPDATE`), tokenized Lua Redis close locks, live Binance `miniTicker`+`bookTicker` Bid/Ask execution & auto-exits, 100-seed Monte Carlo 60-day H1 replay, LINE Flex Card bridge, non-root Docker + `X-API-Key` guard, and GitHub Actions CI running real PostgreSQL + Redis concurrency integration tests (**22/22 Jest tests**).
+- **[`line-webhook-bot-go`](https://github.com/jirasinn/line-webhook-bot-go)** — Clean-architecture Go LINE webhook & 2-way control microservice featuring constant-time raw-body HMAC-SHA256 verification, non-blocking goroutine processing, Redis idempotency deduplication, fail-closed internal push isolation (`:8080` public `/webhook` vs `:8081` internal `/api/notify`), pluggable MongoDB/in-memory stores, Flex Message cards (93%+ `internal/line` & `internal/notify` coverage), and containerized `-race` integration tests on GitHub Actions CI.
 
 *(Most production PropTech work lives in private company repositories; the public repositories above demonstrate my backend architecture, concurrency safety, and testing practices.)*
 
